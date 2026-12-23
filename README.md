@@ -18,10 +18,10 @@ ADHD의 "시작이 안 됨"과 "하다가 딴 데로 샘"을 생각하며 만들
 ## 설치와 실행
 
 1. [Python](https://www.python.org/downloads/) 3.8 이상을 설치합니다. 추가 패키지는 필요 없습니다.
-2. `haksik_robot.pyw`를 내려받아 계속 둘 폴더에 저장합니다.
+2. `snail_snail.pyw`를 내려받아 계속 둘 폴더에 저장합니다.
 3. 더블클릭합니다. 달팽이가 화면 오른쪽 위에 나타납니다.
 
-우분투에서는 `sudo apt install python3-tk`를 한 번 실행한 뒤 `python3 haksik_robot.pyw`로 켭니다.
+우분투에서는 `sudo apt install python3-tk`를 한 번 실행한 뒤 `python3 snail_snail.pyw`로 켭니다.
 
 달팽이를 우클릭하면 자동 실행, 항상 위에 보이기, 종료 메뉴가 나옵니다.
 
@@ -42,7 +42,7 @@ ADHD의 "시작이 안 됨"과 "하다가 딴 데로 샘"을 생각하며 만들
 
 ## 삭제
 
-달팽이를 우클릭해 "컴퓨터 켤 때 자동 실행"을 끄고 종료한 뒤, `haksik_robot.pyw`와 `.haksik_robot.json`을 지웁니다.
+달팽이를 우클릭해 "컴퓨터 켤 때 자동 실행"을 끄고 종료한 뒤, `snail_snail.pyw`와 `.haksik_robot.json`을 지웁니다.
 
 ## 참고
 
